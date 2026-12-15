@@ -1,0 +1,12 @@
+﻿MODEL PALING OPTIMUM (KELOMPOK 03)
+==================================
+Berdasarkan hasil perbandingan 3 arsitektur PyTorch:
+1. Model_1_MLP_Baseline (MLP Standar + ReLU + Dropout)
+2. Model_2_Deep_MLP_BN  (Deep MLP + BatchNorm + LeakyReLU + Dropout)
+3. Model_3_ResMLP_Skip  (Residual MLP + Skip Connection + LayerNorm + GELU + Dropout)
+
+Model Terbaik untuk Regresi maupun Klasifikasi adalah: Model_3_ResMLP_Skip
+- Regresi 2 Lapisan : Test MAE (log10) = 0.0137 | Test R2 = 0.9948
+- Regresi 3 Lapisan : Test MAE (log10) = 0.1018 | Test R2 = 0.8556 (Adam: MAE 0.0985, R2 0.8616)
+- Regresi 4 Lapisan : Test MAE (log10) = 0.2019 | Test R2 = 0.5871
+- Classifier Litologi (54.000 Lapisan): Test Accuracy = 91.89% | F1 = 0.9190

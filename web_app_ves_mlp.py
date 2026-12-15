@@ -21,7 +21,13 @@ import matplotlib.pyplot as plt
 import torch
 import streamlit as st
 
-PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if os.path.isdir(os.path.join(SCRIPT_DIR, "training")):
+    PROJECT_DIR = SCRIPT_DIR
+elif os.path.isdir(os.path.join(SCRIPT_DIR, "Coding", "PROJECT_VES_MLP", "training")):
+    PROJECT_DIR = os.path.join(SCRIPT_DIR, "Coding", "PROJECT_VES_MLP")
+else:
+    PROJECT_DIR = SCRIPT_DIR
 TRAINING_DIR = os.path.join(PROJECT_DIR, "training")
 if TRAINING_DIR not in sys.path:
     sys.path.insert(0, TRAINING_DIR)

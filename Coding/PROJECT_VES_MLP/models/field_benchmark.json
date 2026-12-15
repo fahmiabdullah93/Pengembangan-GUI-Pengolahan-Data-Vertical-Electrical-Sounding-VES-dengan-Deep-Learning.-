@@ -1,0 +1,55 @@
+{
+  "best_architecture": "Model_3_ResMLP_Skip",
+  "results": [
+    {
+      "dataset": "DATA VES KERLAP 2026",
+      "n_points": 21,
+      "v_unit": "mV",
+      "rms_2L": 30.211,
+      "rms_3L": 12.277,
+      "rms_4L": 9.588,
+      "best_n": 4,
+      "best_rms": 9.588
+    },
+    {
+      "dataset": "Data Kerja Praktik VES 1",
+      "n_points": 15,
+      "v_unit": "mV",
+      "rms_2L": 16.435,
+      "rms_3L": 7.106,
+      "rms_4L": 6.179,
+      "best_n": 4,
+      "best_rms": 6.179
+    },
+    {
+      "dataset": "Data Kerja Praktik VES 2",
+      "n_points": 17,
+      "v_unit": "mV",
+      "rms_2L": 9.104,
+      "rms_3L": 7.526,
+      "rms_4L": 7.184,
+      "best_n": 4,
+      "best_rms": 7.184
+    },
+    {
+      "dataset": "Data Geolistrik L1",
+      "n_points": 18,
+      "v_unit": "V",
+      "rms_2L": 108.23,
+      "rms_3L": 108.443,
+      "rms_4L": 108.01,
+      "best_n": 4,
+      "best_rms": 108.01
+    },
+    {
+      "dataset": "Data Geolistrik L2",
+      "n_points": 17,
+      "v_unit": "V",
+      "rms_2L": 58.276,
+      "rms_3L": 46.652,
+      "rms_4L": 46.578,
+      "best_n": 4,
+      "best_rms": 46.578
+    }
+  ]
+}

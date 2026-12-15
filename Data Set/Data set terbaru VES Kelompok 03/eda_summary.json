@@ -1,0 +1,110 @@
+{
+  "synthetic_scenarios": {
+    "2_layer": {
+      "n_soundings": 6000,
+      "rhoa_min": 0.51,
+      "rhoa_max": 2322.19,
+      "rhoa_median": 66.16,
+      "target_cols": [
+        "rho1",
+        "rho2",
+        "h1"
+      ]
+    },
+    "3_layer": {
+      "n_soundings": 6000,
+      "rhoa_min": 0.53,
+      "rhoa_max": 2007.57,
+      "rhoa_median": 55.55,
+      "target_cols": [
+        "rho1",
+        "rho2",
+        "rho3",
+        "h1",
+        "h2"
+      ]
+    },
+    "4_layer": {
+      "n_soundings": 6000,
+      "rhoa_min": 0.51,
+      "rhoa_max": 1772.88,
+      "rhoa_median": 52.13,
+      "target_cols": [
+        "rho1",
+        "rho2",
+        "rho3",
+        "rho4",
+        "h1",
+        "h2",
+        "h3"
+      ]
+    }
+  },
+  "lithology_counts": {
+    "Pasir": 11783,
+    "Lempung Pasiran": 9976,
+    "Batuan Lapuk": 9756,
+    "Lempung": 8058,
+    "Kerikil": 7720,
+    "Batuan Kompak": 6707
+  },
+  "total_synthetic_soundings": 18000,
+  "total_synthetic_layers": 54000,
+  "field_datasets": [
+    {
+      "file": "DATA VES KERLAP 2026.xlsx",
+      "sheet": "Sheet1",
+      "n_points": 21,
+      "ab2_min_m": 1.5,
+      "ab2_max_m": 150.0,
+      "rhoa_min_ohmm": 13.17,
+      "rhoa_max_ohmm": 81.93,
+      "rhoa_median_ohmm": 27.69,
+      "v_unit_detected": "mV"
+    },
+    {
+      "file": "Data_Kerja Praktik_VES_1.xlsx",
+      "sheet": "Data",
+      "n_points": 15,
+      "ab2_min_m": 1.5,
+      "ab2_max_m": 75.0,
+      "rhoa_min_ohmm": 14.46,
+      "rhoa_max_ohmm": 140.58,
+      "rhoa_median_ohmm": 70.61,
+      "v_unit_detected": "mV"
+    },
+    {
+      "file": "Data_Kerja Praktik_VES_2.xlsx",
+      "sheet": "Sheet1",
+      "n_points": 17,
+      "ab2_min_m": 1.5,
+      "ab2_max_m": 75.0,
+      "rhoa_min_ohmm": 14.46,
+      "rhoa_max_ohmm": 113.75,
+      "rhoa_median_ohmm": 70.15,
+      "v_unit_detected": "mV"
+    },
+    {
+      "file": "Data_Geolistrik_Formatted.xlsx",
+      "sheet": "Data Lintasan 1",
+      "n_points": 18,
+      "ab2_min_m": 1.5,
+      "ab2_max_m": 75.0,
+      "rhoa_min_ohmm": 19.64,
+      "rhoa_max_ohmm": 1038.68,
+      "rhoa_median_ohmm": 93.85,
+      "v_unit_detected": "V"
+    },
+    {
+      "file": "Data_Geolistrik_Formatted.xlsx",
+      "sheet": "Data Lintasan 2",
+      "n_points": 17,
+      "ab2_min_m": 1.5,
+      "ab2_max_m": 75.0,
+      "rhoa_min_ohmm": 34.27,
+      "rhoa_max_ohmm": 465.2,
+      "rhoa_median_ohmm": 200.28,
+      "v_unit_detected": "V"
+    }
+  ]
+}

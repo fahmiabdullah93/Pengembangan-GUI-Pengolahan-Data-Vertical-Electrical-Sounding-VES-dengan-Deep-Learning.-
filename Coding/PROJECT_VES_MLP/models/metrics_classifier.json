@@ -1,0 +1,405 @@
+{
+  "device": "cpu",
+  "dropout_p": 0.2,
+  "classes": [
+    "Batuan Kompak",
+    "Batuan Lapuk",
+    "Kerikil",
+    "Lempung",
+    "Lempung Pasiran",
+    "Pasir"
+  ],
+  "models": {
+    "Model_1_MLP_Baseline": {
+      "arch_name": "Model_1_MLP_Baseline",
+      "n_params": 3094,
+      "train_time_sec": 60.0,
+      "best_epoch": 76,
+      "splits": {
+        "train": {
+          "n_samples": 37784,
+          "accuracy": 0.9166,
+          "precision_weighted": 0.9165,
+          "recall_weighted": 0.9166,
+          "f1_weighted": 0.9159
+        },
+        "val": {
+          "n_samples": 8115,
+          "accuracy": 0.9198,
+          "precision_weighted": 0.9198,
+          "recall_weighted": 0.9198,
+          "f1_weighted": 0.9187
+        },
+        "test": {
+          "n_samples": 8101,
+          "accuracy": 0.9142,
+          "precision_weighted": 0.9138,
+          "recall_weighted": 0.9142,
+          "f1_weighted": 0.9135
+        }
+      },
+      "confusion_matrix": [
+        [
+          1022,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1176,
+          279,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          392,
+          759,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          1225,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1429,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1795
+        ]
+      ],
+      "classification_report": {
+        "Batuan Kompak": {
+          "precision": 0.9990224828934506,
+          "recall": 0.9961013645224172,
+          "f1-score": 0.997559785261103,
+          "support": 1026.0
+        },
+        "Batuan Lapuk": {
+          "precision": 0.7480916030534351,
+          "recall": 0.8076923076923077,
+          "f1-score": 0.7767503302509907,
+          "support": 1456.0
+        },
+        "Kerikil": {
+          "precision": 0.7312138728323699,
+          "recall": 0.6548748921484038,
+          "f1-score": 0.6909421939007738,
+          "support": 1159.0
+        },
+        "Lempung": {
+          "precision": 1.0,
+          "recall": 0.9991843393148451,
+          "f1-score": 0.9995920032639739,
+          "support": 1226.0
+        },
+        "Lempung Pasiran": {
+          "precision": 0.9993006993006993,
+          "recall": 0.9930507296733843,
+          "f1-score": 0.9961659114674103,
+          "support": 1439.0
+        },
+        "Pasir": {
+          "precision": 0.9900717043574186,
+          "recall": 1.0,
+          "f1-score": 0.9950110864745011,
+          "support": 1795.0
+        },
+        "accuracy": 0.9142081224540181,
+        "macro avg": {
+          "precision": 0.9112833937395624,
+          "recall": 0.908483938891893,
+          "f1-score": 0.9093368851031255,
+          "support": 8101.0
+        },
+        "weighted avg": {
+          "precision": 0.9138214708952563,
+          "recall": 0.9142081224540181,
+          "f1-score": 0.9135013289815201,
+          "support": 8101.0
+        }
+      }
+    },
+    "Model_2_Deep_MLP_BN": {
+      "arch_name": "Model_2_Deep_MLP_BN",
+      "n_params": 12182,
+      "train_time_sec": 85.3,
+      "best_epoch": 87,
+      "splits": {
+        "train": {
+          "n_samples": 37784,
+          "accuracy": 0.912,
+          "precision_weighted": 0.9148,
+          "recall_weighted": 0.912,
+          "f1_weighted": 0.9102
+        },
+        "val": {
+          "n_samples": 8115,
+          "accuracy": 0.9105,
+          "precision_weighted": 0.9131,
+          "recall_weighted": 0.9105,
+          "f1_weighted": 0.9086
+        },
+        "test": {
+          "n_samples": 8101,
+          "accuracy": 0.9116,
+          "precision_weighted": 0.9142,
+          "recall_weighted": 0.9116,
+          "f1_weighted": 0.91
+        }
+      },
+      "confusion_matrix": [
+        [
+          992,
+          34,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1265,
+          191,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          440,
+          702,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          1201,
+          25,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1435,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          1790
+        ]
+      ],
+      "classification_report": {
+        "Batuan Kompak": {
+          "precision": 1.0,
+          "recall": 0.9668615984405458,
+          "f1-score": 0.9831516352824579,
+          "support": 1026.0
+        },
+        "Batuan Lapuk": {
+          "precision": 0.7274295572167913,
+          "recall": 0.8688186813186813,
+          "f1-score": 0.7918622848200313,
+          "support": 1456.0
+        },
+        "Kerikil": {
+          "precision": 0.786114221724524,
+          "recall": 0.6056945642795514,
+          "f1-score": 0.6842105263157895,
+          "support": 1159.0
+        },
+        "Lempung": {
+          "precision": 1.0,
+          "recall": 0.9796084828711256,
+          "f1-score": 0.9896992171405027,
+          "support": 1226.0
+        },
+        "Lempung Pasiran": {
+          "precision": 0.9795221843003413,
+          "recall": 0.9972202918693537,
+          "f1-score": 0.9882920110192838,
+          "support": 1439.0
+        },
+        "Pasir": {
+          "precision": 0.988404196576477,
+          "recall": 0.9972144846796658,
+          "f1-score": 0.992789794786467,
+          "support": 1795.0
+        },
+        "accuracy": 0.9116158498950747,
+        "macro avg": {
+          "precision": 0.913578359969689,
+          "recall": 0.9025696839098206,
+          "f1-score": 0.9050009115607555,
+          "support": 8101.0
+        },
+        "weighted avg": {
+          "precision": 0.9142034038204344,
+          "recall": 0.9116158498950747,
+          "f1-score": 0.9100414998408197,
+          "support": 8101.0
+        }
+      }
+    },
+    "Model_3_ResMLP_Skip": {
+      "arch_name": "Model_3_ResMLP_Skip",
+      "n_params": 19814,
+      "train_time_sec": 98.48,
+      "best_epoch": 82,
+      "splits": {
+        "train": {
+          "n_samples": 37784,
+          "accuracy": 0.9184,
+          "precision_weighted": 0.9188,
+          "recall_weighted": 0.9184,
+          "f1_weighted": 0.9184
+        },
+        "val": {
+          "n_samples": 8115,
+          "accuracy": 0.9222,
+          "precision_weighted": 0.9224,
+          "recall_weighted": 0.9222,
+          "f1_weighted": 0.9221
+        },
+        "test": {
+          "n_samples": 8101,
+          "accuracy": 0.9189,
+          "precision_weighted": 0.9195,
+          "recall_weighted": 0.9189,
+          "f1_weighted": 0.919
+        }
+      },
+      "confusion_matrix": [
+        [
+          1009,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1182,
+          274,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          332,
+          825,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1221,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1435,
+          4
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          11,
+          1772
+        ]
+      ],
+      "classification_report": {
+        "Batuan Kompak": {
+          "precision": 1.0,
+          "recall": 0.9834307992202729,
+          "f1-score": 0.9916461916461916,
+          "support": 1026.0
+        },
+        "Batuan Lapuk": {
+          "precision": 0.7720444154147615,
+          "recall": 0.8118131868131868,
+          "f1-score": 0.7914295279544694,
+          "support": 1456.0
+        },
+        "Kerikil": {
+          "precision": 0.7425742574257426,
+          "recall": 0.7118205349439172,
+          "f1-score": 0.7268722466960352,
+          "support": 1159.0
+        },
+        "Lempung": {
+          "precision": 1.0,
+          "recall": 0.9959216965742251,
+          "f1-score": 0.9979566816510013,
+          "support": 1226.0
+        },
+        "Lempung Pasiran": {
+          "precision": 0.988973121984838,
+          "recall": 0.9972202918693537,
+          "f1-score": 0.9930795847750865,
+          "support": 1439.0
+        },
+        "Pasir": {
+          "precision": 0.9966254218222722,
+          "recall": 0.9871866295264624,
+          "f1-score": 0.9918835712286594,
+          "support": 1795.0
+        },
+        "accuracy": 0.9188989013702012,
+        "macro avg": {
+          "precision": 0.916702869441269,
+          "recall": 0.914565523157903,
+          "f1-score": 0.9154779673252406,
+          "support": 8101.0
+        },
+        "weighted avg": {
+          "precision": 0.9194932956310936,
+          "recall": 0.9188989013702012,
+          "f1-score": 0.9190424322679083,
+          "support": 8101.0
+        }
+      }
+    }
+  },
+  "best_architecture": "Model_3_ResMLP_Skip"
+}
