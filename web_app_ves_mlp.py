@@ -2,7 +2,7 @@
 web_app_ves_mlp.py
 ------------------
 Aplikasi Web Interaktif (Streamlit) Pengolahan Data VES 1D
-Menggunakan Integrasi 3 Pilihan Model PyTorch MLP & Least Squares
+Menggunakan Integrasi 3 Pilihan Model PyTorch MLP 
 dengan Multi-Skenario Model (2, 3, dan 4 Lapisan) + Overlay Perbandingan.
 
 Kelompok 3 — Program Studi Teknik Geofisika ITERA
